@@ -1,35 +1,41 @@
-# Hi, I'm Ahmed Ibrahim 👋
+<div align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Ahmed Ibrahim | Software Engineering and AI" />
+  <br/><br/>
+  <a href="https://ahmed-ibrahim222.github.io/portfolio/"><strong>Live Portfolio ↗</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-ibrahim-012691384/"><strong>LinkedIn ↗</strong></a>
+</div>
 
-**Computer Science student · Software development · AI/ML learner**
+## About me
 
-I enjoy turning ideas into practical software, from object-oriented desktop applications to data-driven projects. I'm currently strengthening my programming fundamentals and exploring machine learning through hands-on practice.
+I'm Ahmed, a Computer Science student at Modern Academy and an aspiring software engineer based in Cairo, Egypt. I build web and desktop applications, enjoy solving practical problems, and am exploring AI and machine learning through hands-on practice.
 
-## What I'm working on
-
-- Developing projects with Java, C++ and Python
-- Improving my understanding of OOP, data structures and relational databases
-- Learning the fundamentals of AI and machine learning
+- **Currently exploring:** AI/ML fundamentals, AI-assisted development and practical automation.
+- **How I work:** understand the problem, break it down, build, test and iterate.
+- **Beyond code:** one year of chat support experience and HR team leadership at GDG on Campus, Modern Academy.
 
 ## Technical toolkit
 
 | Area | Technologies |
-| --- | --- |
-| Programming | Java, C++, Python |
-| Databases | SQL, Microsoft SQL Server |
-| Web fundamentals | HTML, CSS, JavaScript |
-| Tools | Git, GitHub, NetBeans, VS Code |
+|---|---|
+| **Programming** | Java · C++ · Python |
+| **Web** | HTML · CSS · JavaScript |
+| **Databases** | SQL · SQL Server · JDBC |
+| **Foundations** | OOP · Data Structures · Problem Solving |
+| **Tools** | Git · GitHub · VS Code · NetBeans |
+| **AI** | Machine learning fundamentals · Prompt engineering |
 
-## Featured projects
+## Selected projects
 
-### [E-Book Management System](https://github.com/ahmed-ibrahim222/online-library-java)
-A collaborative academic Java Swing application for managing books, authors and publishers using SQL Server and JDBC. My contribution focused on Java OOP and refining the existing database schema.
-
-### [Nova Store](https://github.com/ahmed-ibrahim222/nova-store)
-An individual project: Arabic RTL e-commerce storefront with product filters, shopping cart, simulated checkout and client-side admin dashboard, built with HTML, CSS and vanilla JavaScript.
-
-### [HealthPlus Pharmacy](https://github.com/ahmed-ibrahim222/healthplus-pharmacy)
-An individual educational pharmacy storefront project, featuring a catalog, cart, simulated account session and calculator. No real orders or authentication.
+| Project | What I built | Explore |
+|---|---|---|
+| **Personal Portfolio** | Responsive, scroll-driven portfolio presenting my projects and skills. | [Live site](https://ahmed-ibrahim222.github.io/portfolio/) · [Code](https://github.com/ahmed-ibrahim222/portfolio) |
+| **Nova Store** | Individual Arabic RTL storefront with product filters, cart and simulated checkout. | [Live demo](https://ahmed-ibrahim222.github.io/nova-store/) · [Code](https://github.com/ahmed-ibrahim222/nova-store) |
+| **E-Book Management System** | Collaborative academic Java Swing/SQL Server desktop app. My contribution focused on Java OOP and refining the existing database schema. | [Code](https://github.com/ahmed-ibrahim222/online-library-java) |
+| **HealthPlus Pharmacy** | Individual educational storefront with illustrative catalog, cart, demo account session and calculator; no real orders or authentication. | [Live demo](https://ahmed-ibrahim222.github.io/healthplus-pharmacy/) · [Code](https://github.com/ahmed-ibrahim222/healthplus-pharmacy) |
 
 ---
 
-Always learning, building and improving one project at a time.
+<div align="center">
+  <sub>Learning continuously. Building thoughtfully. Improving with every project.</sub>
+</div>
